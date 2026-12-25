@@ -1,0 +1,7 @@
+# Speed Demon II — car file. Names the agent doing the work and the
+# windshield text. A push without a valid file is a failed push.
+ai_agent: [claude-code]
+
+windshield:
+  text: "EMBASSY ON THE GRID"
+  font: stencil
